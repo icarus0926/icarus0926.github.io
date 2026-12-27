@@ -1,0 +1,74 @@
+CantoGo · 词典来源与许可
+Dictionary credits and licences · 2026-12-27
+
+一、20 个扩展主题
+
+扩展词典供查阅。词形、读音和英文义项经过程序筛选与归类，尚未逐条通过粤语母语者复核。简体字形可能与普通话说法不同。分类仅供查找，同一词在不同语境中可能有不同的读音或意思。
+
+CC-Canto
+2017-02-02 版，© 2015–2017 Pleco Inc.
+提供粤语词形、简体字形、粤拼与英文义项。原始资料使用 CC BY-SA 3.0。
+https://cccanto.org/download.html
+https://cccanto.org/cccanto-170202.zip
+https://creativecommons.org/licenses/by-sa/3.0/
+
+CC-CEDICT Cantonese Readings
+2015-09-23 版，© 2015 Pleco Software Incorporated
+提供与 CC-CEDICT 对照的粤拼。原始资料使用 CC BY-SA 3.0。
+https://cccanto.org/cccedict-canto-readings-150923.zip
+https://creativecommons.org/licenses/by-sa/3.0/
+
+CC-CEDICT
+CC-CEDICT contributors，MDBG 发布。v1.0，原档日期 2026-12-27。
+含早期 CEDICT 资料，© 1997, 1998 Paul Andrew Denisowski。
+提供繁简词形与英文义项。所用主词表使用 CC BY-SA 4.0。
+https://cc-cedict.org/wiki/
+https://www.mdbg.net/chinese/dictionary?page=cc-cedict
+https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.zip
+https://creativecommons.org/licenses/by-sa/4.0/
+
+CantoGo 的改编包括选取部分词条、按繁简字形及拼音匹配粤拼、统一空格与大小写、截取英文义项、去重及按主题编排。词典中的来源标签区分 CC-Canto 与采用 Pleco 粤拼的 CC-CEDICT。未用普通话拼音推算粤拼。
+
+本次扩展词典改编部分按知识共享署名—相同方式共享 4.0 国际许可协议提供。分享时请保留署名、来源和许可链接，注明所做修改，按该许可的相同方式共享条款发布改编。上游 3.0 资料的改编条款见第 4(b) 条。
+The adapted 20-theme dictionary is licensed under CC BY-SA 4.0. Original source licences are listed above.
+https://creativecommons.org/licenses/by-sa/4.0/
+https://creativecommons.org/licenses/by-sa/3.0/legalcode.en
+
+二、基础词库及语义参考
+
+Cantonese Wordnet 1.0，Global Wordnet Association。上游采用 CC BY 4.0。CantoGo 选取词形和粤拼，展开读音变体，并对部分教学读音、释义和示例作了编辑。
+Sio, Joanna Ut-Seong & Morgado da Costa, Luis (2019). Building the Cantonese Wordnet. Proceedings of the Tenth Global Wordnet Conference, pp. 206–215.
+https://github.com/lmorgadodacosta/CantoneseWN
+https://creativecommons.org/licenses/by/4.0/
+
+WordNet 3.0，© 2006 Princeton University. All rights reserved.
+Chinese Open Wordnet，© 2013, 2014 Francis Bond and Shan Wang. All rights reserved.
+Wang, Shan & Bond, Francis (2013). Building the Chinese Open Wordnet (COW): Starting from Core Synsets. Sixth International Joint Conference on Natural Language Processing.
+部分基础释义按同义集关联。扩展词典选词时还参考了中英文语义类别。保留各自的版权、使用条件与免责声明。不得使用 Princeton University 或 Princeton 的名称为该软件或数据库的分发进行广告宣传。
+https://wordnet.princeton.edu/
+https://omwn.org/
+完整原文随包提供，文件名为 PRINCETON-WORDNET-LICENSE.txt 和 COW-LICENSE。
+
+读音与用法另参考《粵典》公开词表、香港语言学学会粤拼小组《電腦用漢字粵語拼音表》及香港中文大学的粤语资料。《粵典》词表及其读音为公有领域，此说明不延伸到词典其他内容。香港语言学学会字表采用 CC BY 4.0，部分教学读音经修订。
+https://words.hk/faiman/analysis/wordslist/
+https://github.com/lshk-org/jyutping-table
+https://creativecommons.org/licenses/by/4.0/
+https://humanum.arts.cuhk.edu.hk/Lexis/lexi-can/
+https://www.cuhk.edu.hk/lin/cbrc/CantoneseGrammar/multimedia/20.htm
+
+三、独立词频资料
+
+Cifu v1，GNU General Public License version 3 (GPL-3.0)。
+Lai, Regine & Winterstein, Grégoire (2020). Cifu: a Frequency Lexicon of Hong Kong Cantonese. Proceedings of the 12th Language Resources and Evaluation Conference, pp. 3062–3070.
+https://github.com/gwinterstein/Cifu
+https://raw.githubusercontent.com/gwinterstein/Cifu/master/Lexicon/Cifu-v1.txt
+原档 SHA-256 0508704fe094baa0b99c188f8ae8fd1874cfb52fe6e246b50f695f6cf788729d
+
+CantoGo 于 2026-12-27 整理本版词频数据。基础版按 Word 字形精确匹配，取 SpokenAdult 列同形记录的最高正整数。不同义项可能共享同一词形的计数。未匹配到正值时不据此推断频率。扩展词典另参考了口语和书面计数筛选候选，主题顺序不能视为官方词频排名。
+
+词频资料单独保留 GPL-3.0。网页包中的 CIFU-SPOKEN.tsv 以可编辑的 UTF-8 制表符格式列出实际匹配的正值，每个 Word 保留一行。随包的 CIFU-LICENSE.txt 为完整许可及免责条款。分发修改后的词频资料时请保留相应版权、许可、修改说明和可编辑源数据。
+https://github.com/gwinterstein/Cifu/blob/master/LICENSE
+
+四、使用范围
+
+课程示例、部分译文和分类有 AI 辅助编写或编辑。文学短句注明作品与作者，译文为教学摘译。不得将自动核对视作作者、机构或母语者对应用的认可。各项许可仅适用于对应资料，不自动涵盖其他软件、插画、商标、语音或模型。
