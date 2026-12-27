@@ -1,7 +1,7 @@
 CantoGo · 词典来源与许可
 Dictionary credits and licences · 2026-12-27
 
-一、20 个扩展主题
+一、20 个扩展主题及口语补充
 
 扩展词典供查阅。词形、读音和英文义项经过程序筛选与归类，尚未逐条通过粤语母语者复核。简体字形可能与普通话说法不同。分类仅供查找，同一词在不同语境中可能有不同的读音或意思。
 
@@ -30,9 +30,13 @@ https://creativecommons.org/licenses/by-sa/4.0/
 CantoGo 的改编包括选取部分词条、按繁简字形及拼音匹配粤拼、统一空格与大小写、截取英文义项、去重及按主题编排。词典中的来源标签区分 CC-Canto 与采用 Pleco 粤拼的 CC-CEDICT。未用普通话拼音推算粤拼。
 
 本次扩展词典改编部分按知识共享署名—相同方式共享 4.0 国际许可协议提供。分享时请保留署名、来源和许可链接，注明所做修改，按该许可的相同方式共享条款发布改编。上游 3.0 资料的改编条款见第 4(b) 条。
-The adapted 20-theme dictionary is licensed under CC BY-SA 4.0. Original source licences are listed above.
+The adapted dictionary, including Everyday Cantonese, is licensed under CC BY-SA 4.0. Original source licences are listed above.
 https://creativecommons.org/licenses/by-sa/4.0/
 https://creativecommons.org/licenses/by-sa/3.0/legalcode.en
+
+CantoGo · 日常口语补充 · 122 个词头
+本册繁简字形和粤拼来自 Pleco CC-Canto（2017-02-02，CC BY-SA 3.0）。CantoGo 参照 Cifu 成人口语中的同形同音记录选词，按场景重新编排和编辑英文义项，未发布词频或声称为高频榜。AI 辅助编写，待粤语母语者复核。本册改编部分采用 CC BY-SA 4.0。
+Everyday Cantonese · Selected CC-Canto forms and readings, reordered with edited English glosses. AI-assisted, pending native review. Adaptation licensed under CC BY-SA 4.0.
 
 二、基础词库及语义参考
 
